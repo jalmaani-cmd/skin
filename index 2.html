@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>يناسب بشرتي؟</title>
+<meta name="description" content="صورة المنتج ومكوناته وقاعدته، وهل يناسب البشرة والحامل والمرضع.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3cdca">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17090f);--ink:light-dark(#2b0f1b,#f7e9ee);--mut:light-dark(#6e4d5a,#c9a9b5);--card:light-dark(#fff,#241019);--soft:light-dark(#faf3f5,#301722);--deep:light-dark(#3b1023,#30101f);--hot:light-dark(#a3265a,#f29ab8);--onhot:light-dark(#fff,#2b0f1b);--line:light-dark(#e6d6dc,#4a2a38);--good:light-dark(#d9eee1,#1d4a34);--mid:light-dark(#fbe6bd,#594113);--bad:light-dark(#f9d3d5,#701f2e);--nil:light-dark(#ece4e7,#45303a)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.4;margin:0;font-weight:700}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.25}
+h2{font-size:22px}h3{font-size:16px}p{margin:0}
+.w{max-width:960px;margin:auto;padding:28px 16px}
+button,.btn{font:500 16px "IBM Plex Sans Arabic",Tahoma,sans-serif;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+button:hover,.btn:hover{border-color:var(--hot)}
+.hot,button[aria-pressed=true]{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
+:focus-visible,.btn:focus-within{outline:3px solid var(--hot);outline-offset:2px}
+.btn input{position:absolute;opacity:0;width:1px;height:1px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stack{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+a{color:var(--hot);overflow-wrap:anywhere}
+input[type=text],textarea{width:100%;font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:10px 14px}
+.note{font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+header{background:var(--deep);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px;font-weight:700;font-size:18px}
+.bar a{color:#fff;font-size:15px;font-weight:500;text-decoration:none;padding:10px 0}
+.hero{padding-block:20px 40px}
+.hero .txt>p{color:#ecd3dd;margin-top:8px;max-width:52ch}
+form{display:flex;gap:6px;background:#fff;border-radius:14px;padding:6px;margin:22px 0 12px}
+form input[type=text]{border:0;background:#fff;color:#2b0f1b}
+form input::placeholder{color:#6e4d5a}
+form .hot{background:#a3265a;border-color:#a3265a;color:#fff;padding-inline:24px}
+.hero .row button{background:transparent;color:#fff;border-color:#ffffff66}
+.hero :focus-visible{outline-color:#fff}
+
+#out:empty{display:none}
+#out:not(:empty)+#demo{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.grid button{display:grid;align-content:start;justify-items:start;text-align:start;border-radius:14px;padding:10px;line-height:1.45;font-size:15px;gap:4px}
+.pic{width:100%;height:150px;background:#fff;border-radius:10px;display:grid;place-items:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:contain}
+.pic svg{height:112px}
+.top{display:grid;grid-template-columns:minmax(120px,32%) 1fr;gap:18px;align-items:center}
+.top .pic{height:220px;border:1px solid var(--line)}
+.top [dir=auto]{text-align:right}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.box{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
+.v{display:table;font-weight:700;font-size:16px;line-height:1.5;border-radius:8px;padding:4px 12px;margin:8px 0;background:var(--nil)}
+.good .v,.v.good{background:var(--good)}.mid .v,.v.mid{background:var(--mid)}.bad .v,.v.bad{background:var(--bad)}
+.types{margin-top:8px}
+.types div{display:grid;grid-template-columns:72px 116px 1fr;gap:12px;align-items:center;border-top:1px solid var(--line);padding:8px 0}
+.types .v{margin:0;font-size:14px;width:100%;text-align:center;padding:4px 6px}
+.types .me{font-weight:700;color:var(--hot)}
+.types p{font-size:14px;line-height:1.55}
+@media(max-width:520px){.types div{grid-template-columns:1fr 124px}.types p{grid-column:1/-1}.types p:empty{display:none}}
+ul{margin:6px 0 0;padding-inline-start:20px}
+details{border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;font-weight:700;min-height:32px}
+textarea{direction:ltr;min-height:170px}
+label.ck{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+label.ck input{width:24px;height:24px;flex:none;accent-color:var(--hot)}
+progress{width:100%;height:8px;accent-color:var(--hot)}
+#cam{border-radius:12px;overflow:hidden;min-height:200px;background:#3b1023}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;padding:0 0 6px}
+#quiz{background:var(--soft)}
+.it{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+.it .pic{height:56px;border:1px solid var(--line)}.it .pic svg{height:44px}
+.it .open{background:transparent;border:0;justify-content:flex-start;text-align:start;padding:0;line-height:1.5}
+footer{border-top:1px solid var(--line)}
+
+.ic{width:22px;height:22px;flex:none;margin-inline-end:8px}
+:root{--bg:light-dark(#fffafa,#1f1215);--ink:light-dark(#40232b,#fbe9ea);--mut:light-dark(#79575f,#d0aeb3);--card:light-dark(#fff,#2d1b1f);--soft:light-dark(#fcefee,#3a2329);--deep:light-dark(#f3cdca,#4a282f);--hot:light-dark(#a8475c,#f3a9b5);--onhot:light-dark(#fff,#33161d);--line:light-dark(#f0dcdb,#4c3036)}
+header{color:var(--ink);border-radius:0 0 36px 36px}.bar a{color:inherit}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;align-items:center;padding-block:4px 32px}.art{width:100%;max-width:400px;margin:auto;display:block}
+.hero .txt>p{color:inherit}h1{font-size:clamp(28px,5vw,44px)}
+form,form input[type=text]{background:var(--card);color:var(--ink)}form{border-radius:30px;box-shadow:0 8px 24px #a8475c26}form input::placeholder{color:var(--mut)}form .hot{background:var(--hot);border-color:var(--hot);color:var(--onhot)}
+button,.btn{border-radius:24px}form input[type=text]{border-radius:24px}
+.hero .row button{background:var(--card);color:var(--ink);border-color:transparent}.hero :focus-visible{outline-color:var(--hot)}
+.card,.box{border-radius:24px;border-color:transparent;box-shadow:0 4px 22px #a8475c1a}.card .box{box-shadow:none;background:var(--soft)}
+.v{border-radius:16px}.grid button{border-radius:22px;box-shadow:0 4px 18px #a8475c1a;border-color:transparent}.pic{border-radius:16px}
+@media(max-width:620px){.hero{grid-template-columns:1fr;gap:6px}.art{grid-row:1;max-width:250px}.hero .txt{text-align:center}.hero .row{justify-content:center}.hero .row button{flex:1;padding-inline:8px;font-size:15px}.bar{padding-bottom:0}}
+</style>
+</head>
+<body>
+<header><div class="w bar"><span>يناسب بشرتي؟</span><a href="#me">بيانات بشرتي</a></div>
+<div class="w hero"><div class="txt">
+<h1>تحليل مكونات منتجات البشرة والمكياج</h1>
+<p>القاعدة، ونوع البشرة المناسب، وملاءمته للحامل والمرضع.</p>
+<form id="f"><input type="text" id="q" aria-label="اسم المنتج أو رقم الباركود" placeholder="اسم المنتج بالإنجليزي" autocomplete="off" enterkeyhint="search" maxlength="120"><button class="hot">ابحث</button></form>
+<div class="row"><button type="button" id="scan"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4M7 8v8M10 8v8M13 8v8M17 8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>تصوير الباركود</span></button><button type="button" id="ing"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l1.5-2.500h5L16 7h4v12H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.500" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>تصوير المكونات</span></button></div></div><svg class="art" viewBox="0 0 360 300" aria-hidden="true"><defs>
+<linearGradient id="g1"><stop stop-color="#d9828f"/><stop offset=".28" stop-color="#f7c3c6"/><stop offset=".6" stop-color="#eba3aa"/><stop offset="1" stop-color="#c56c7c"/></linearGradient>
+<linearGradient id="g2"><stop stop-color="#e3d3cf"/><stop offset=".3" stop-color="#fff"/><stop offset=".7" stop-color="#f8efed"/><stop offset="1" stop-color="#d6c1bd"/></linearGradient>
+<linearGradient id="g3"><stop stop-color="#a9764f"/><stop offset=".3" stop-color="#f1d2ae"/><stop offset=".65" stop-color="#d3a176"/><stop offset="1" stop-color="#93613d"/></linearGradient></defs>
+<circle cx="190" cy="140" r="122" fill="#fff" opacity=".42"/>
+<path d="M30 242v26c0 14 68 26 152 26s152-12 152-26v-26z" fill="#dfa9a7"/><ellipse cx="182" cy="242" rx="152" ry="26" fill="#f6d5d2"/>
+<ellipse cx="196" cy="246" rx="122" ry="14" fill="#c98f90" opacity=".4"/>
+<path d="M150 20h22v-8q0-6 6-6h40q8 0 8 8v4h-44v32h-32z" fill="url(#g3)"/><rect x="138" y="48" width="56" height="26" rx="5" fill="url(#g3)"/><path d="M118 88q0-14 14-14h68q14 0 14 14v148q0 10-48 10t-48-10z" fill="url(#g2)"/><path d="M142 134h48M142 146h34" stroke="#b77a80" stroke-width="3" stroke-linecap="round"/>
+<path d="M66 118q0-20 14-20t14 20v24H66z" fill="#8f4354"/><rect x="58" y="138" width="44" height="24" rx="4" fill="url(#g3)"/><path d="M40 178q0-16 16-16h48q16 0 16 16v64q0 10-40 10t-40-10z" fill="url(#g1)"/><rect x="58" y="188" width="44" height="34" rx="3" fill="#fff" opacity=".8"/>
+<path d="M218 184q0-7 50-7t50 7v20H218z" fill="url(#g3)"/><path d="M212 206q0-6 56-6t56 6v32q0 16-56 16t-56-16z" fill="url(#g1)"/><path d="M246 226h44" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg>
+</div></header>
+
+<main id="out" class="w" aria-live="polite"></main>
+<section class="w" id="demo"></section>
+
+<section class="w" id="me"><div class="card stack">
+<div><h2>بيانات بشرتي</h2><p>الاختيار مرة وحدة، ويُحفظ على هذا الجهاز.</p></div>
+<div id="prof" class="stack"></div><div id="quiz" class="box stack" hidden></div>
+</div></section>
+<section class="w" id="sw" hidden><h2>منتجاتي</h2><div id="saved"></div></section>
+<footer class="w note stack">
+<p>النتائج إرشادية ومبنية على قائمة المكونات فقط، وما تغني عن الطبيب أو الصيدلي. التركيز غالباً ما ينكتب على العبوة، والشركات تغيّر التركيبات، فالعبوة اللي باليد هي المرجع.</p>
+<p>صور المنتجات وبياناتها من <a href="https://world.openbeautyfacts.org" target="_blank" rel="noopener">Open Beauty Facts</a> (رخصة ODbL، والصور CC BY-SA). الصور اللي تلتقطها تتحلل داخل الجهاز وما تُرفع.</p>
+</footer>
+
+<script>
+/* ---------- قواعد المكونات ---------- */
+const SRC={
+ aad:['AAD','https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care'],
+ mtb:['MotherToBaby','https://mothertobaby.org/fact-sheets/topical-acne-treatments-pregnancy/'],
+ lret:['LactMed','https://www.ncbi.nlm.nih.gov/books/NBK501419/'],
+ lhq:['LactMed','https://www.ncbi.nlm.nih.gov/books/NBK500669/'],
+ lsa:['LactMed','https://www.ncbi.nlm.nih.gov/books/NBK500675/'],
+ fda:['FDA','https://www.fda.gov/consumers/consumer-updates/mercury-poisoning-linked-skin-products'],
+ eu:['EU 2024/996','https://eur-lex.europa.eu/eli/reg/2024/996/oj']};
+/* re, الاسم, [حكم الحمل, السبب, المصدر], [حكم الرضاعة, السبب, المصدر] */
+const RISK=[
+ [/mercur|calomel/,'زئبق',['avoid','سام، ولازم يتوقف استخدام المنتج.','fda'],['avoid','سام، والرضّع حساسين له بشكل خاص.','fda']],
+ [/\bretin(ol|al|yl|oate|oic|aldehyde)|retinoate|tretinoin|adapalene|tazarotene|trifarotene/,'ريتينويد (مشتقات فيتامين A)',['avoid','يُنصح بتجنب الريتينويدات في الحمل.','aad'],['ask','ما فيه دراسات كافية في الرضاعة. ما يوضع على الصدر، وما يلامس جلد الطفل مكانه.','lret']],
+ [/^(?!.*butyl).*\bhydroquinone\b/,'هيدروكينون',['avoid','يُنصح بتجنبه في الحمل.','aad'],['ask','ما فيه دراسات عليه في الرضاعة، والاستخدام الطويل صعب تبريره.','lhq']],
+ [/arbutin/,'أربوتين',['ask','قريب من الهيدروكينون وممكن يحتوي آثار منه.','eu'],['ask','قريب من الهيدروكينون وممكن يحتوي آثار منه.','eu']],
+ [/finasteride|spironolactone|tetracycline|doxycycline|minocycline|fluorouracil/,'مادة دوائية',['avoid','ضمن المواد اللي يُنصح بتجنبها في الحمل.','aad'],['ask','دواء، وقراره عند الطبيب.',null]],
+ [/clobetasol|betamethasone|mometasone|triamcinolone|fluocino/,'كورتيزون',['ask','دواء، وقراره عند الطبيب.',null],['ask','دواء، وقراره عند الطبيب.',null]],
+ [/^salicylic acid|acide salicylique|acido salicilico|betaine salicylate|capryloyl salicylic|willow|salix/,'حمض الساليسيليك أو مصدره',['ask','التركيز فوق 2% يحتاج استشارة. منتجات بدون وصفة ممكن تُستخدم عند الحاجة.','aad'],['ask','ما فيه معلومات كافية على الجلد. يُبعد عن الصدر وعن ملامسة الطفل.','lsa']],
+ [/benzoyl peroxide|peroxyde de benzoyle/,'بنزويل بيروكسايد',['ask','استخدام محدود وبعد استشارة.','aad'],['ask','دراسته قليلة، والواصل للحليب غالباً قليل. يُبعد عن الصدر.','mtb']],
+ [/(methyl|ethyl|propyl|butyl)paraben|phthalate|triclosan|^phenol$/,'بارابين أو فثالات أو تريكلوسان',['ask','يُنصح بالتقليل منه وسؤال الطبيب.','aad'],null],
+ [/(rosmarinus|rosemary|ocimum|basil|jasmin|salvia|sage).*\boil\b/,'زيت عطري',['ask','من الزيوت اللي يُنصح بالتقليل منها.','aad'],null]];
+/* re, الاسم, الفائدة, مناسب لـ, غير مناسب لـ */
+const FIT=[
+ [/niacinamide/,'Niacinamide','يوازن الدهون ويهدّي التصبغات',['دهنية','مختلطة','حبوب','تصبغات','مسام'],[]],
+ [/^salicylic acid|betaine salicylate|capryloyl salicylic/,'Salicylic Acid','ينظف المسام',['دهنية','مختلطة','حبوب','مسام'],['جافة','جفاف','حساسية']],
+ [/benzoyl peroxide/,'Benzoyl Peroxide','للحبوب',['حبوب'],['جافة','جفاف','حساسية']],
+ [/azelaic/,'Azelaic Acid','للحبوب والتصبغات',['حبوب','تصبغات'],[]],
+ [/hyaluron/,'Hyaluronic Acid','ترطيب',['جافة','جفاف'],[]],
+ [/^glycerin|^glycérine|^glycerol/,'Glycerin','ترطيب',['جافة','جفاف'],[]],
+ [/ceramide/,'Ceramides','تدعم حاجز البشرة',['جافة','جفاف','حساسية'],[]],
+ [/panthenol|allantoin|centella|madecassoside|bisabolol/,'مهدئات','تهدئة',['حساسية'],[]],
+ [/urea$/,'Urea','ترطيب وتنعيم',['جافة','جفاف'],[]],
+ [/ascorb/,'Vitamin C','تفتيح التصبغات',['تصبغات','خطوط دقيقة'],[]],
+ [/tranexamic|arbutin|kojic/,'مكونات تفتيح','للتصبغات',['تصبغات'],[]],
+ [/\bretin(ol|al|yl|oate|oic|aldehyde)|retinoate|tretinoin|adapalene/,'Retinoid','للخطوط والحبوب والتصبغات',['خطوط دقيقة','حبوب','تصبغات'],['جافة','جفاف','حساسية']],
+ [/peptide/,'Peptides','للخطوط الدقيقة',['خطوط دقيقة'],[]],
+ [/^(glycolic|lactic|mandelic) acid/,'AHA','تقشير لطيف',['تصبغات','خطوط دقيقة'],['حساسية']],
+ [/shea|butyrospermum|petrolatum|squalane/,'مرطبات غنية','تحبس الرطوبة',['جافة','جفاف'],[]],
+ [/zinc pca/,'Zinc PCA','للدهون الزايدة',['دهنية','حبوب'],[]],
+ [/cocos nucifera.*oil|coconut oil|isopropyl myristate|cocoa.*butter|theobroma/,'زيوت أو دهون ثقيلة','ممكن تسد المسام عند البعض',[],['دهنية','مختلطة','حبوب','مسام']],
+ [/\b(lavandula|mentha|eucalyptus|citrus|rosmarinus|melaleuca|cinnamomum)\b.*\boil\b|^menthol/,'زيوت عطرية','ممكن تهيّج',[],['حساسية']],
+ [/^parfum|fragrance|limonene|linalool|citronellol|geraniol/,'عطر','ممكن يهيّج',[],['حساسية']],
+ [/^sodium (lauryl|laureth) sulfate/,'سلفات','تنظيف قوي ممكن ينشّف',[],['جافة','جفاف','حساسية']]];
+const SIL=/methicone|siloxane|silsesquioxane|dimethiconol|siloxysilicate|silicone/,
+OIL=/\b(oil|huile|butter|wax|beurre)\b|triglyceride|petrolatum|vaseline|paraffin|squal[ae]n|dodecane|hexadecane|isononyl|isopropyl (myristate|palmitate)|ethylhexyl (palmitate|stearate)|cera alba|lanolin|polyisobutene|polybutene|alkane|dicaprylyl|caprylate|laurate$|stearin|malate$|octyldodecanol/,
+WAT=/^(aqua|water|eau)\b|\b(leaf|flower|fruit) water\b|hydrosol/,
+POW=/^(talc|mica|silica|kaolin|nylon|zea mays|magnesium stearate|zinc stearate|boron nitride|synthetic fluorphlogopite)/;
+const LEX=('aqua water eau glycerin glycol propylene butylene pentylene hexylene caprylyl propanediol hexanediol alcohol denat cetyl cetearyl stearyl behenyl acid sodium potassium calcium magnesium zinc oxide titanium dioxide iron oxides chloride hydroxide sulfate phosphate citrate citric lactic glycolic salicylic mandelic azelaic benzoic hyaluronic hyaluronate hyaluronan hydrolyzed niacinamide panthenol allantoin betaine urea ceramide cholesterol phytosphingosine tocopherol tocopheryl acetate ascorbic ascorbyl glucoside retinol retinal retinyl palmitate retinoate hydroxypinacolone tretinoin adapalene hydroquinone arbutin tranexamic kojic benzoyl peroxide paraben methylparaben ethylparaben propylparaben butylparaben phenoxyethanol ethylhexylglycerin sorbate benzoate dehydroacetic chlorphenesin triclosan phthalate disodium tetrasodium edta carbomer xanthan gum cellulose hydroxyethylcellulose acrylates copolymer crosspolymer acrylate taurate polyacrylamide polysorbate laureth lauryl lauroyl cocoyl cocamidopropyl hydroxysultaine sarcosinate isethionate glutamate coco decyl capryl ceteareth steareth peg ppg stearate glyceryl sorbitan oleate laurate myristate isopropyl isostearate isononyl isononanoate ethylhexyl methoxycinnamate octocrylene homosalate avobenzone oxybenzone triazone dimethicone cyclopentasiloxane cyclohexasiloxane trisiloxane dimethiconol phenyl trimethicone methicone vinyl trimethylsiloxysilicate silica talc mica kaolin nylon boron nitride petrolatum paraffin paraffinum liquidum mineral squalane squalene isododecane isohexadecane triglyceride caprylic capric oil butter wax seed fruit leaf root flower extract juice powder shea butyrospermum parkii cocos nucifera helianthus annuus simmondsia chinensis jojoba olea europaea argania spinosa ricinus communis castor prunus rosa canina camellia sinensis centella asiatica madecassoside aloe barbadensis calendula chamomilla bisabolol salix alba willow rosmarinus officinalis lavandula citrus parfum fragrance limonene linalool geraniol citronellol citral coumarin hexyl cinnamal benzyl salicylate peptide palmitoyl tetrapeptide hexapeptide adenosine caffeine glucose sucrose trehalose sorbitol maltodextrin sodium pca arginine glycine serine proline collagen elastin silk lecithin hydrogenated cera carnauba candelilla copernicia cerifera euphorbia ozokerite polyethylene polybutene ultramarines carmine lake aluminum hydroxide tin red yellow blue mercury mercurous calomel lauroyl lactylate behentrimonium methosulfate quaternium polyquaternium guar triethanolamine tromethamine aminomethyl propanol gluconolactone potassium gluconate disteardimonium hectorite bentonite dipropylene ethoxydiglycol isostearyl octyldodecanol dicaprylyl carbonate ether diisostearyl malate polyglyceryl diisostearate triisostearate sesquioleate').split(' ');
+const LS=new Set(LEX);
+const lev=(a,b,m)=>{if(Math.abs(a.length-b.length)>m)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]};
+const fix=w=>{if(LS.has(w)||w.length<6||/^\d+$/.test(w))return w;let v=w.replace(/0/g,'o').replace(/[1|!]/g,'l');if(LS.has(v))return v;const m=v.length>9?2:1;let best=null,bd=9,tie=0;for(const x of LEX){if(x.length<6)continue;const d=lev(v,x,m);if(d<bd){bd=d;best=x;tie=0}else if(d===bd&&x!==best)tie=1}return bd<=m&&!tie?best:w};
+/* نص خام ← قائمة مكونات */
+function parse(t){t=String(t||'').replace(/-\s*\n\s*(?=[a-zA-Z])/g,'').replace(/\s+/g,' ');
+ const k=[...t.matchAll(/ingr[ée]di[ea]nt(s|es|i|en)?[^:;,]{0,30}[:;]/gi)].pop();if(k&&t.length-k.index>30)t=t.slice(k.index+k[0].length);
+ const e=t.search(/\(?\s*(code )?f\.?\s?i\.?\s?l\b|\bdistribut|\bmade in\b|\bmanufactured\b|www\.|\bwarnings?\b|\bdirections?\b/i);if(e>30)t=t.slice(0,e);
+ t=t.replace(/(\d),\s?(\d)/g,'$1‚$2').replace(/\s*\/\s*/g,'/');
+ return t.split(/[,;•·|\n]|\.\s+(?=[A-Z])/).map(x=>x.replace(/‚/g,',').replace(/[*†®™_[\]{}]/g,'').replace(/^[\s.:\-]+|[\s.:\-]+$/g,'')).filter(x=>x.length>1&&/[a-zé]/i.test(x)).map(raw=>{const n=raw.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/(\s|\/|\(|\))/).map(fix).join('');return{raw,n,ok:n.split(/[^a-zé]+/).some(w=>LS.has(w)||SIL.test(w))}})}
+/* المطابقة على النص الأصلي والمصحّح، وعلى كل جزء من اسم مركّب مثل Aqua/Water */
+const hit=(re,i)=>[i.n,i.raw.toLowerCase()].some(s=>re.test(s)||s.split(/[/()]/).some(p=>re.test(p.trim())));
+function base(L){if(L.length<3)return{v:'غير مؤكد',d:'قائمة المكونات ما تكفي لتحديد القاعدة.',a:[]};
+ const T=L.slice(0,6),ix=re=>T.map((x,i)=>hit(re,x)?i:-1).filter(i=>i>=0);
+ const w=ix(WAT),s=ix(SIL),o=ix(OIL).filter(i=>!s.includes(i)),nm=a=>a.map(i=>T[i].raw);
+ let v,d,a;
+ if(w.length&&w[0]<=2){
+  if(s.length&&(s[0]<=2||s.length>1)){v='خليط: ماء وسيليكون';d='الماء والسيليكون الاثنين من أول المكونات.';a=[w[0],...s]}
+  else if(o.length&&(o[0]<=2||o.length>1)){v='خليط: ماء وزيت';d='الماء أول، ومعه زيوت أو دهون بنسبة واضحة.';a=[w[0],...o]}
+  else{v='مائي';d=s.length||o.length?'الماء هو الأساس، ومعه نسبة أقل من السيليكون أو الزيوت.':'الماء هو الأساس، وما فيه سيليكون أو زيت بين أول المكونات.';a=[w[0],...s,...o]}
+ }else if(s.length&&(!o.length||s[0]<o[0])){v=o.length?'سيليكون مع زيوت':'سيليكون';d='السيليكون يسبق الماء والزيوت في القائمة.';a=[...s,...o]}
+ else if(o.length){v=s.length?'زيتي مع سيليكون':'زيتي';d='الزيوت أو الشموع هي الأساس.';a=[...o,...s]}
+ else if(ix(POW).length){v='بودرة';d='الأساس مسحوق جاف، مو سائل.';a=ix(POW)}
+ else{v='غير مؤكد';d='أول المكونات ما توضح القاعدة.';a=[]}
+ return{v,d,a:nm(a),sil:L.some(x=>hit(SIL,x))}}
+function risk(all,L,which,full){const f=[];for(const r of RISK){const m=all.filter(i=>hit(r[0],i));if(m.length&&r[which])f.push({n:r[1],raw:[...new Set(m.map(x=>x.raw))].slice(0,3).join('، '),lv:r[which][0],why:r[which][1],src:r[which][2]})}
+ f.sort((a,b)=>(a.lv==='ask')-(b.lv==='ask'));return{lv:f.length?f[0].lv:full?'none':'unknown',f}}
+/* ملاءمة كل نوع بشرة */
+const TYPES=[['عادية',['عادية']],['جافة',['جافة','جفاف']],['دهنية',['دهنية']],['مختلطة',['مختلطة']],['حساسة',['حساسية']]];
+const TL={yes:['مناسب','good'],ok:['غالباً مناسب','good'],care:['بحذر','mid'],no:['الأفضل غيره','bad'],unk:['غير مؤكد','']};
+function types(L,b){const enough=L.length>=5&&L.filter(x=>x.ok).length/L.length>=.7,alc=L.slice(0,6).some(i=>hit(/^alcohol denat|^alcohol$|^sd alcohol/,i)),strong=L.some(i=>hit(/\bretin(ol|al|yl|oate|oic)|retinoate|tretinoin|adapalene|benzoyl peroxide/,i));
+ if(L.some(i=>hit(RISK[0][0],i)))return TYPES.map(([t])=>({t,lv:'no',why:'فيه زئبق، وما يُستخدم لأي بشرة.'}));
+ const drug=L.some(i=>hit(RISK[2][0],i)||hit(RISK[4][0],i)||hit(RISK[5][0],i));
+ return TYPES.map(([t,k])=>{const g=[],c=[];for(const [re,n,,a,z] of FIT){if(!L.some(i=>hit(re,i)))continue;if(a.some(x=>k.includes(x)))g.push(n);if(z.some(x=>k.includes(x)))c.push(n)}
+  if(alc&&(t==='جافة'||t==='حساسة'))c.push('كحول بنسبة عالية');
+  if((t==='دهنية'||t==='مختلطة')&&/^زيتي/.test(b.v)&&!c.length)c.push('قاعدة زيتية');
+  if(t==='عادية'&&strong)c.push('مادة فعالة قوية، والبداية تكون بالتدريج');
+  if(drug)c.push('مادة تحتاج إشراف طبيب');
+  const lv=c.length?(g.length||t==='عادية'?'care':c.length===1&&c[0]==='عطر'||c[0]==='قاعدة زيتية'||c[0]==='مادة تحتاج إشراف طبيب'?'care':'no'):!enough?'unk':g.length?'yes':'ok';
+  return{t,lv,why:[g.length?'معه: '+g.join('، '):'',c.length?'ضده: '+c.join('، '):''].filter(Boolean).join('. ')}})}
+function analyze(p,me){const L=parse(p.text),A=p.alt?L.concat(parse(p.alt)):L;
+ const known=L.filter(x=>x.ok).length,full=p.checked?L.length>0:p.src==='db'&&L.length>=5&&known/L.length>=.7;
+ const want=[me.type,...me.need].filter(Boolean),good=[],bad=[];
+ for(const [re,n,why,g,b] of FIT){if(!L.some(i=>hit(re,i)))continue;const gg=g.filter(x=>want.includes(x)),bb=b.filter(x=>want.includes(x));if(gg.length)good.push({n,why,to:gg});if(bb.length)bad.push({n,why,to:bb})}
+ const top=L.slice(0,6);if(top.some(i=>hit(/^alcohol denat|^alcohol$|^sd alcohol/,i))){const b=['جافة','جفاف','حساسية'].filter(x=>want.includes(x));if(b.length)bad.push({n:'كحول بنسبة عالية',why:'ممكن ينشّف',to:b})}
+ const hg=A.some(i=>hit(RISK[0][0],i)),dr=A.some(i=>hit(RISK[2][0],i)||hit(RISK[4][0],i)||hit(RISK[5][0],i));
+ if(hg||dr){good.length=0;bad.push({n:hg?'زئبق':'مادة دوائية',why:hg?'المنتج ما يُستخدم':'تحتاج إشراف طبيب',to:['كل الأنواع']})}
+ const lv=hg||dr?'no':!want.length?'ask':!L.length?'unknown':bad.length?(good.length?'maybe':'no'):good.length?'yes':'plain';
+ const has=re=>L.some(i=>hit(re,i)),c=[],ret=has(/\bretin(ol|al|yl|oate|oic)|retinoate|tretinoin|adapalene/),aha=has(/^(glycolic|lactic|mandelic) acid/)&&true,bha=has(/^salicylic acid/),bpo=has(/benzoyl peroxide/);
+ if(ret)c.push('الريتينويد يُستخدم مساءً مع واقي شمس الصبح.','الأفضل ما ينجمع مع أحماض التقشير بنفس الليلة.');else if(aha||bha)c.push('أحماض التقشير تحتاج واقي شمس، والأفضل ما تنجمع مع الريتينول بنفس الليلة.');if(bpo)c.push('البنزويل بيروكسايد ممكن يبيّض المناشف والملابس.');
+ if(A.some(i=>hit(RISK[0][0],i)))c.unshift('فيه اسم يدل على الزئبق. المنتج ما يُستخدم.');
+ const bs=base(L);return{L,known,full,base:bs,types:types(A.length>L.length&&hg?A:L,bs),preg:risk(A,L,2,full),milk:risk(A,L,3,full),fit:{lv,good,bad},c}}
+</script>
+
+<script>
+{
+const $=i=>document.getElementById(i),out=$('out'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+const me=get('skin.me',{tone:'',type:'',need:[]});let saved=get('skin.saved',[]),cur=null,list=[],job=0,cam=null,lastQ='';
+const go=()=>out.scrollIntoView({block:'start',behavior:'smooth'});
+const VESSEL='<svg viewBox="0 0 100 140" aria-hidden="true"><rect x="36" y="12" width="28" height="28" rx="4" fill="#4a1029"/><rect x="18" y="38" width="64" height="100" rx="16" fill="#c98aa0"/><rect x="24" y="46" width="9" height="82" rx="4" fill="#fff" opacity=".5"/><rect x="38" y="72" width="34" height="34" rx="4" fill="#fff" opacity=".9"/></svg>';
+const okImg=u=>/^(https:\/\/images\.openbeautyfacts\.org\/|data:image\/jpeg)/.test(u||'');
+const pic=p=>`<div class="pic">${okImg(p.photo||p.img)?`<img src="${esc(p.photo||p.img)}" alt="${esc(p.name)}" loading="lazy">`:VESSEL}</div>`;
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.parentNode.className==='pic')e.target.outerHTML=VESSEL},true);
+const lib=u=>new Promise((ok,no)=>{if(document.querySelector(`script[src="${u}"]`)?.dataset.ok)return ok();const s=document.createElement('script');s.src=u;s.onload=()=>{s.dataset.ok=1;ok()};s.onerror=()=>{s.remove();no()};document.head.append(s)});
+
+/* ---------- البحث ---------- */
+const OBF='https://world.openbeautyfacts.org/',FLD='fields=code,product_name,product_name_en,brands,image_front_url,ingredients_text,ingredients_text_en,categories_tags';
+const AR={'سيرافي':'cerave','سيرا في':'cerave','لاروش بوزيه':'la roche posay','لاروش':'la roche posay','ذا اورديناري':'the ordinary','اورديناري':'the ordinary','نيفيا':'nivea','لوريال':'loreal','ميبيلين':'maybelline','مايبيلين':'maybelline','غارنييه':'garnier','غارنيه':'garnier','فيشي':'vichy','بيوديرما':'bioderma','افين':'avene','نارس':'nars','ديور':'dior','ماك':'mac','نيوتروجينا':'neutrogena','يوسرين':'eucerin','سيتافيل':'cetaphil','فازلين':'vaseline','دوف':'dove'};
+const score=t=>{const L=parse(t);return L.length?L.filter(x=>x.ok).length+L.filter(x=>x.ok).length/L.length:0};
+const conv=o=>{const a=o.ingredients_text||'',b=o.ingredients_text_en||'',f=score(a)>=score(b)*.9;return{id:'db'+o.code,code:o.code,name:o.product_name||o.product_name_en||'بدون اسم',brand:o.brands||'',img:o.image_front_url||'',text:f?a:b,alt:f?b:a,src:'db',cats:(o.categories_tags||[]).join(' ')}};
+const api=async u=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);try{const r=await fetch(OBF+u,{signal:c.signal});if(r.status===404)return{};if(!r.ok)throw 0;return await r.json()}finally{clearTimeout(t)}};
+const msg=(h,b='')=>{out.innerHTML=`<div class="card stack"><h2>${h}</h2>${b}</div>`};
+const PH=`<div class="row"><label class="btn hot">تصوير المكونات<input type="file" id="c1" data-ocr accept="image/*" capture="environment"></label><label class="btn">تحميل صورة<input type="file" id="c2" data-ocr accept="image/*"></label><button type="button" data-a="type">كتابة المكونات</button></div>`;
+const miss=t=>msg(t,`<p>صورة واضحة لقائمة المكونات تكفي للتحليل.</p>${PH}<p class="note">أفضل نتيجة: صورة قريبة، إضاءة قوية بدون لمعة، والسطور مستقيمة.</p>`);
+async function search(q){q=q.trim();stopCam();if(!q){$('q').focus();return}lastQ=q;const my=++job,d=q.replace(/[\s-]/g,'');
+ if(/^\d{8,14}$/.test(d))return byCode(d);
+ let s=q;for(const k of Object.keys(AR).sort((a,b)=>b.length-a.length))s=s.replace(k,AR[k]);
+ msg('أبحث عن المنتج',`<p dir="auto">${esc(q)}</p><progress></progress>`);go();
+ try{const r=await api('cgi/search.pl?search_simple=1&action=process&json=1&page_size=24&'+FLD+'&search_terms='+encodeURIComponent(s));if(my!==job)return;
+  list=(r.products||[]).filter(o=>o.code&&(o.product_name||o.product_name_en)).map(conv).sort((a,b)=>(!!b.text-!!a.text)||(!!b.img-!!a.img));
+  list.length?results():miss('ما لقيت المنتج')}
+ catch{if(my===job)msg('ما وصل رد من قاعدة المنتجات',`<p>ممكن الشبكة ضعيفة أو القاعدة مشغولة. نجرب بعد دقيقة، أو من صورة المكونات.</p><div><button type="button" data-a="again">إعادة المحاولة</button></div>${PH}`)}}
+async function byCode(c){const my=++job;lastQ=c;msg('أبحث عن الباركود',`<p>${esc(c)}</p><progress></progress>`);go();
+ try{const r=await api('api/v2/product/'+c+'.json?'+FLD);if(my!==job)return;if(r.product&&r.status!==0){list=[];open(conv({code:c,...r.product}))}else miss('الباركود مو موجود في القاعدة')}
+ catch{if(my===job)msg('ما وصل رد من قاعدة المنتجات',`<div><button type="button" data-a="again">إعادة المحاولة</button></div>${PH}`)}}
+const results=()=>{out.innerHTML=`<div class="stack"><h2>أي واحد منهم؟</h2><div class="grid">${list.map((p,i)=>`<button type="button" data-i="${i}">${pic(p)}<b dir="auto">${esc(p.name)}</b><span dir="auto">${esc(p.brand)}</span>${p.text?'':'<span class="note">بدون مكونات</span>'}</button>`).join('')}</div><div class="card stack"><h3>منتجي مو بينهم</h3>${PH}</div></div>`};
+
+/* ---------- صفحة المنتج ---------- */
+const open=p=>{cur=p;show();go()};
+const RL={avoid:['الأفضل تجنّبه','bad'],ask:['يُسأل الطبيب أو الصيدلي','mid'],unknown:['المعلومات ما تكفي',''],none:['ما لقيت مكونات معروف تجنّبها','good']};
+const FL={yes:['يناسب','good'],maybe:['يناسب بشروط','mid'],no:['الأفضل غيره','bad'],plain:['ما فيه شي واضح معه أو ضده',''],ask:['حدد بشرتك من قسم «بيانات بشرتي»',''],unknown:['المعلومات ما تكفي','']};
+const rbox=(t,r,x)=>`<div class="box ${RL[r.lv][1]}"><h3>${t}</h3><b class="v">${RL[r.lv][0]}</b>${r.f.length?`<ul>${r.f.map(f=>`<li><b>${f.n}</b> (<bdi>${esc(f.raw)}</bdi>): ${f.why}${f.src?` <a href="${SRC[f.src][1]}" target="_blank" rel="noopener">${SRC[f.src][0]}</a>`:''}</li>`).join('')}</ul>${x?'':'<p class="note">القائمة ممكن تكون ناقصة، فممكن فيه مكونات ثانية ما انفحصت.</p>'}`:r.lv==='none'?'<p>هذا مو تأكيد إنه آمن، بس ما ظهر شي من القائمة اللي يفحصها الموقع.</p>':'<p>القائمة ناقصة أو ما تأكدنا منها. تراجعها من «قائمة المكونات» تحت.</p>'}</div>`;
+const flist=(t,a)=>a.length?`<p><b>${t}</b></p><ul>${a.map(x=>`<li><b><bdi>${x.n}</bdi></b>: ${x.why} (${x.to.join('، ')})</li>`).join('')}</ul>`:'';
+const TONE={'دافئ':'درجات عليها W أو Warm أو Golden.','بارد':'درجات عليها C أو Cool أو Rose.','محايد':'درجات عليها N أو Neutral.','زيتوني':'درجات عليها Olive، أو N مائلة للأصفر.'};
+const tbox=r=>`<div class="box"><h3>يناسب أي نوع بشرة؟</h3><div class="types">${r.types.map(x=>{const mine=me.type===x.t||x.t==='حساسة'&&me.need.includes('حساسية');return`<div><span${mine?' class="me"':''}>${x.t}${mine?' (بشرتي)':''}</span><b class="v ${TL[x.lv][1]}">${TL[x.lv][0]}</b><p>${x.why}</p></div>`}).join('')}</div></div>`;
+function show(){const p=cur,r=analyze(p,me),mk=/foundation|concealer|powder|lipstick|blush|bronzer|tint|bb cream|cc cream|make-?up|كونسيلر|فاونديشن|روج/i.test(p.name+' '+p.cats),un=r.L.filter(x=>!x.ok),isS=saved.some(s=>s.id===p.id);
+out.innerHTML=`<div class="stack">${list.length?'<div><button type="button" data-a="back">رجوع للنتائج</button></div>':''}
+<div class="card stack"><div class="top">${pic(p)}<div class="stack" style="gap:8px"><p dir="auto">${esc(p.brand)}</p><h2 dir="auto">${esc(p.name)}</h2><div class="row"><button type="button" class="hot" data-a="save">${isS?'محفوظ، تحديث':'احفظه'}</button><label class="btn">${okImg(p.photo||p.img)?'غيّر الصورة':'أضف صورته'}<input type="file" id="ph" accept="image/*"></label></div></div></div>
+${p.src==='me'?`<input type="text" id="nm" aria-label="اسم المنتج" placeholder="اسم المنتج" maxlength="120" value="${esc(p.name==='منتج من صورة'?'':p.name)}">`:''}
+${r.L.length?'':`<div class="box stack"><b>المنتج موجود، بس مكوناته ما انكتبت في القاعدة.</b>${PH}</div>`}
+${r.c.length?`<div class="box mid"><h3>انتباه</h3><ul>${r.c.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+${tbox(r)}
+<div class="two"><div class="box"><h3>القاعدة</h3><b class="v">${r.base.v}</b><p>${r.base.d}</p>${r.base.a.length?`<p class="note">اعتماداً على: <bdi>${esc(r.base.a.join('، '))}</bdi></p>`:''}</div>
+<div class="box ${FL[r.fit.lv][1]}"><h3>لبشرتي</h3><b class="v">${FL[r.fit.lv][0]}</b>${flist('معه',r.fit.good)}${flist('ضده',r.fit.bad)}</div>
+${rbox('الحامل',r.preg,r.full)}${rbox('المرضع',r.milk,r.full)}</div>
+${mk?`<div class="box"><h3>الدرجة حسب الـ undertone</h3><p>${TONE[me.tone]||'حدد الـ undertone من قسم «بيانات بشرتي».'}</p></div>`:''}
+<details ${p.src==='me'&&!p.checked?'open':''} id="det"><summary>قائمة المكونات (${r.L.length})</summary><div class="stack" style="padding-top:10px">
+<textarea id="tx" spellcheck="false" aria-label="قائمة المكونات">${esc(p.text)}</textarea>
+${un.length?`<p class="note"><b>كلمات تحتاج مراجعة:</b> <bdi>${esc(un.slice(0,12).map(x=>x.raw).join('، '))}</bdi></p>`:''}
+<label class="ck"><input type="checkbox" id="ck" ${p.checked?'checked':''}><span>راجعت القائمة على العبوة، وهي كاملة وصحيحة</span></label>
+<div class="row"><button type="button" class="hot" data-a="re">حلّل من جديد</button></div></div></details>
+${p.src==='db'?`<p class="note"><a href="${OBF}product/${esc(p.code)}" target="_blank" rel="noopener">صفحة المنتج في Open Beauty Facts</a>. بياناتها من متطوعين، فالأفضل مقارنتها بالعبوة.</p>`:''}</div></div>`}
+const draw=()=>{$('sw').hidden=!saved.length;$('saved').innerHTML=saved.map((p,i)=>`<div class="it">${pic(p)}<button type="button" class="open" data-o="${i}"><span dir="auto"><b>${esc(p.name)}</b><br>القاعدة: ${base(parse(p.text)).v}</span></button><button type="button" data-d="${i}" aria-label="حذف ${esc(p.name)}">حذف</button></div>`).join('')};
+const save=()=>{const c={...cur};const n=[c,...saved.filter(s=>s.id!==c.id)].slice(0,60);if(put('skin.saved',n))saved=n;else{delete c.photo;if(put('skin.saved',n)){saved=n;alert('انحفظ المنتج بدون صورته لأن مساحة المتصفح امتلأت.')}else{alert('ما انحفظ. مساحة المتصفح ممتلئة أو الحفظ مقفل.');return}}draw();show()};
+
+/* ---------- الصور ---------- */
+const canvas=async(file,max,min=0)=>{const u=URL.createObjectURL(file);try{const im=new Image();im.src=u;await im.decode();const m=Math.max(im.naturalWidth,im.naturalHeight),k=m>max?max/m:m<min?min/m:1,c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);return c}finally{URL.revokeObjectURL(u)}};
+async function ocr(file){const my=++job,keep=cur&&out.contains($('tx'))&&cur.src==='db'&&!cur.text?cur:null;stopCam();
+ msg('أقرأ المكونات من الصورة','<p id="st">أجهّز القارئ. أول مرة تاخذ وقت أطول.</p><progress id="pg" max="1" value="0"></progress>');go();let w;
+ try{const c=await canvas(file,2400,1600),x=c.getContext('2d'),d=x.getImageData(0,0,c.width,c.height),a=d.data;
+  const h=new Uint32Array(256);for(let i=0;i<a.length;i+=4){const g=(a[i]*77+a[i+1]*150+a[i+2]*29)>>8;a[i]=g;h[g]++}
+  const n=a.length/4;let lo=0,hi=255,s=0;while((s+=h[lo])<n*.02&&lo<254)lo++;s=0;while((s+=h[hi])<n*.02&&hi>lo+1)hi--;
+  let med=0;s=0;while((s+=h[med])<n/2)med++;const inv=med<(lo+hi)/2-20&&med<110;
+  for(let i=0;i<a.length;i+=4){let g=Math.max(0,Math.min(255,(a[i]-lo)*255/(hi-lo)));if(inv)g=255-g;a[i]=a[i+1]=a[i+2]=g}x.putImageData(d,0,0);
+  await lib('https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js');
+  w=await Tesseract.createWorker('eng',1,{logger:m=>{if(my===job&&m.status==='recognizing text'&&$('pg')){$('st').textContent='أقرأ النص';$('pg').value=m.progress}}});
+  const r=await w.recognize(c);if(my!==job)return;const t=r.data.text||'',L=parse(t);
+  if(L.filter(x=>x.ok).length<2){msg('ما قدرت أقرأ المكونات',`<p>الصورة ممكن تكون بعيدة أو فيها لمعة. نجرب صورة أقرب، أو كتابة القائمة.</p>${PH}`);return}
+  const text=L.map(x=>x.raw).join(', ');
+  cur=keep?{...keep,text,alt:'',src:'me',checked:false}:{id:'me'+Date.now(),name:lastQ&&!/^\d+$/.test(lastQ)?lastQ:'منتج من صورة',brand:'',img:'',text,src:'me',cats:'',checked:false};show();go()}
+ catch{if(my===job)msg('ما اكتملت القراءة',`<p>يحتاج القارئ اتصال بالإنترنت أول مرة، وصورة بصيغة عادية مثل JPG.</p>${PH}`)}finally{w?.terminate()}}
+async function stopCam(){const c=cam;cam=null;if(c)try{await c.stop();c.clear()}catch{}}
+async function scan(){await stopCam();const my=++job;msg('الباركود قدام الكاميرا','<div id="cam"></div><p id="cs">أفتح الكاميرا</p><div class="row"><button type="button" data-a="stop">إغلاق</button><label class="btn">من صورة<input type="file" id="bf" accept="image/*"></label></div><p class="note">أو كتابة الرقم اللي تحت الباركود في خانة البحث.</p>');go();
+ try{await lib('https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js');if(my!==job)return;
+  const F=Html5QrcodeSupportedFormats,c=new Html5Qrcode('cam',{formatsToSupport:[F.EAN_13,F.EAN_8,F.UPC_A,F.UPC_E],verbose:false});
+  let done=0;await c.start({facingMode:'environment'},{fps:12,qrbox:(w,h)=>({width:Math.floor(w*.85),height:Math.max(60,Math.floor(Math.min(h*.5,w*.45)))})},async t=>{if(done)return;done=1;await stopCam();byCode(t)},()=>{});
+  if(my!==job){try{await c.stop()}catch{}return}cam=c;$('cs').textContent='الخطوط داخل الإطار، والمسافة تقريباً شبر.'}
+ catch{if(my===job&&$('cs'))$('cs').textContent='الكاميرا ما انفتحت. يلزم السماح لها من إعدادات المتصفح، أو استخدام «من صورة».'}}
+async function codeFile(f){await stopCam();const my=++job;msg('أقرأ الباركود','<div id="cam" style="min-height:0"></div><progress></progress>');try{await lib('https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js');const c=new Html5Qrcode('cam');const t=await c.scanFile(f,false);if(my===job)byCode(t)}catch{if(my===job)msg('ما ظهر باركود في الصورة',`<p>كتابة الرقم في خانة البحث تعطي نفس النتيجة.</p><div class="row"><button type="button" data-a="scan">إعادة التصوير</button></div>`)}}
+
+/* ---------- بشرتي ---------- */
+const OPT={tone:['الـ undertone',['دافئ','بارد','محايد','زيتوني']],type:['نوع البشرة',['دهنية','جافة','مختلطة','عادية']],need:['يهمني (أكثر من خيار)',['حبوب','تصبغات','جفاف','حساسية','مسام','خطوط دقيقة']]};
+const QZ=[['لون عروق المعصم بضوء النهار؟',[['أخضر','w'],['أزرق أو بنفسجي','c'],['خليط','n']]],['أي إكسسوار ينوّر الوجه أكثر؟',[['ذهبي','w'],['فضي','c'],['الاثنين','n']]],['ورقة بيضاء جنب الوجه تبيّن البشرة:',[['مصفرّة أو ذهبية','w'],['وردية','c'],['مخضرّة','o'],['ما يبان فرق','n']]]];let ans=[];
+const prof=()=>{$('prof').innerHTML=Object.entries(OPT).map(([k,[t,o]])=>`<fieldset><legend>${t}</legend><div class="row">${o.map((v,i)=>`<button type="button" id="p-${k}-${i}" data-k="${k}" data-v="${v}" aria-pressed="${k==='need'?me.need.includes(v):me[k]===v}">${v}</button>`).join('')}${k==='tone'?'<button type="button" id="dk">ما أعرف</button>':''}</div></fieldset>`).join('')};
+const upd=()=>{put('skin.me',me);prof();if(cur&&$('tx')){sync();show()}};
+const sync=()=>{if($('tx')){if($('tx').value!==cur.text){cur.text=$('tx').value;cur.alt=''}cur.checked=$('ck').checked;if($('nm'))cur.name=$('nm').value.trim()||'منتج من صورة'}};
+const quiz=()=>{let r='';if(ans.filter(Boolean).length===3){const n=c=>ans.filter(x=>x===c).length;me.tone=ans[2]==='o'?'زيتوني':n('w')>1?'دافئ':n('c')>1?'بارد':'محايد';upd();r=`<p><b>الأقرب: ${me.tone}.</b> نتيجة تقريبية، وتغييرها ممكن من الخيارات فوق.</p>`}
+$('quiz').innerHTML=QZ.map(([t,o],i)=>`<fieldset><legend>${t}</legend><div class="row">${o.map(([l,v])=>`<button type="button" id="z-${i}-${v}" data-i="${i}" data-v="${v}" aria-pressed="${ans[i]===v}">${l}</button>`).join('')}</div></fieldset>`).join('')+r};
+$('prof').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='dk'){$('quiz').hidden=!$('quiz').hidden;ans=[];quiz();return}const{k,v}=b.dataset;if(k==='need')me.need=me.need.includes(v)?me.need.filter(x=>x!==v):[...me.need,v];else me[k]=me[k]===v?'':v;upd();$(b.id).focus({preventScroll:true})};
+$('quiz').onclick=e=>{const b=e.target.closest('button');if(b){ans[b.dataset.i]=b.dataset.v;quiz();$(b.id).focus({preventScroll:true})}};
+
+/* ---------- الأحداث ---------- */
+const manual=()=>{cur={id:'me'+Date.now(),name:lastQ&&!/^\d+$/.test(lastQ)?lastQ:'منتج من صورة',brand:'',img:'',text:'',src:'me',cats:'',checked:false};show();$('tx').focus()};
+$('f').onsubmit=e=>{e.preventDefault();$('q').blur();search($('q').value)};
+$('scan').onclick=scan;$('ing').onclick=()=>{stopCam();job++;lastQ='';cur=null;list=[];miss('مكونات المنتج');go()};
+out.onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;if(b.dataset.i)open(list[+b.dataset.i]);else if(a==='back'){job++;results();go()}else if(a==='again')search(lastQ);else if(a==='type')manual();else if(a==='scan')scan();else if(a==='stop'){job++;stopCam();out.innerHTML=''}else if(a==='save'){sync();save()}else if(a==='re'){sync();show();go()}};
+out.onchange=async e=>{const t=e.target;if(t.id==='ck'||t.id==='nm'){sync();if(t.id==='ck'){show();$('det').open=true}return}const f=t.files?.[0];if(!f)return;if('ocr'in t.dataset)ocr(f);else if(t.id==='bf')codeFile(f);else if(t.id==='ph'){sync();const p=cur;try{p.photo=(await canvas(f,600)).toDataURL('image/jpeg',.8);if(cur===p)show()}catch{alert('ما قدرت أفتح الصورة. صيغة JPG تشتغل.')}}};
+$('saved').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.d){const p=saved[+b.dataset.d];if(!confirm('حذف «'+p.name+'» من منتجاتي؟'))return;saved=saved.filter(x=>x!==p);put('skin.saved',saved);draw()}else{job++;stopCam();list=[];open({...saved[+b.dataset.o]})}};
+prof();draw();
+const ex=analyze({text:'Aqua, Niacinamide, Glycerin, Propanediol, Zinc PCA, Panthenol, Sodium Hyaluronate, Phenoxyethanol, Parfum',src:'db'},{type:'',need:[]});
+$('demo').innerHTML=`<div class="stack"><div><h2>كذا يطلع التحليل</h2><p class="note">مثال توضيحي لسيروم نياسيناميد فيه عطر، مو منتج محدد.</p></div>${tbox(ex)}<div class="two"><div class="box"><h3>القاعدة</h3><b class="v">${ex.base.v}</b><p>${ex.base.d}</p></div>${rbox('الحامل',ex.preg,ex.full)}</div></div>`;
+}
+</script>
+</body>
+</html>
